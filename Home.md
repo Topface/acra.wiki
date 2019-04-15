@@ -5,3 +5,4 @@ Welcome to the acra wiki!
 * [Reports fields description](wiki/ReportContent)
 * [ProGuard configuration](wiki/ProGuard)
 * [Change log](wiki/ChangeLog)
+* [Maybe HackerOne > You vulnerable](wiki/ChangeLog)
